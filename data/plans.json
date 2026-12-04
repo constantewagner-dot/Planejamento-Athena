@@ -1639,5 +1639,26 @@
     ],
     "createdAt": "2026-12-04T19:37:55.618Z",
     "updatedAt": "2026-12-04T19:37:55.619Z"
+  },
+  {
+    "id": "mx9e2mi9uvp9c5",
+    "teacherId": "msdxycjq8pglkn",
+    "classId": "msdvumvkcd8nol",
+    "subjectId": "msp2k9jhaap6xl",
+    "title": "planejamento  JANYNE",
+    "creationDate": "2026-12-04",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-04",
+    "content": "",
+    "objective": "",
+    "methodology": "planejamento semanal",
+    "resources": "",
+    "evaluation": "",
+    "supervisionNotes": "",
+    "attachmentIds": [
+      "mx9e1evi2cchem"
+    ],
+    "createdAt": "2026-12-04T19:40:59.889Z",
+    "updatedAt": "2026-12-04T19:40:59.889Z"
   }
 ]
