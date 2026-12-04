@@ -1616,24 +1616,28 @@
     "updatedAt": "2026-11-16T17:48:08.620Z"
   },
   {
-    "id": "mwjk59jxm8ciho",
-    "teacherId": "mvsffz2bmzll42",
+    "id": "mx9dyobn6ok4mu",
+    "teacherId": "msdxycjq8pglkn",
     "classId": "msdvumvkcd8nol",
-    "subjectId": "msdy1jypjzvekf",
-    "title": "plano seemanal",
-    "creationDate": "2026-11-16",
-    "startDate": "2026-11-11",
-    "endDate": "2026-11-11",
+    "subjectId": "msp30hoexsnrp3",
+    "title": "PLANEJAMENTO MENSAL",
+    "creationDate": "2026-12-04",
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-11",
     "content": "",
     "objective": "",
-    "methodology": "",
+    "methodology": "PLANEJAMETO JOÃO",
     "resources": "",
     "evaluation": "",
     "supervisionNotes": "",
     "attachmentIds": [
-      "mwjk57tykbhl8x"
+      "mx9dv2rrb8c6ny",
+      "mx9dvdm6zommny",
+      "mx9dvjfnjjzzvz",
+      "mx9dw5q1zu30rh",
+      "mx9dwa2b8lmy2z"
     ],
-    "createdAt": "2026-11-16T17:49:00.189Z",
-    "updatedAt": "2026-11-16T17:49:00.189Z"
+    "createdAt": "2026-12-04T19:37:55.618Z",
+    "updatedAt": "2026-12-04T19:37:55.619Z"
   }
 ]
